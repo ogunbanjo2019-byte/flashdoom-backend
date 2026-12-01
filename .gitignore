@@ -1,0 +1,46 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime and coverage output
+coverage/
+.nyc_output/
+.tmp/
+tmp/
+
+# Build/output directories
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local database backups and dumps
+*.sql.gz
+*.dump
+*.backup
+
+# Local certificates and private keys
+*.pem
+*.key
+*.crt
+
+# TypeScript/tool caches if created by external tools
+*.tsbuildinfo

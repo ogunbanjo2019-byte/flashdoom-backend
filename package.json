@@ -1,0 +1,19 @@
+{
+  "name": "flashdoom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "db:setup": "node scripts/setup-db.js"
+  },
+  "dependencies": {
+    "cookie": "^1.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^4.22.3",
+    "nodemailer": "^7.0.10",
+    "pg": "^8.16.3"
+  }
+}
